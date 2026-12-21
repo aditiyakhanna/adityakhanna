@@ -2,7 +2,7 @@ import pathlib, shutil
 from markdown_it import MarkdownIt
 from mdit_py_plugins.anchors import anchors_plugin
 
-SITE = "https://YOUR-NAME.onrender.com"
+SITE = "https://adityakhanna.onrender.com/"
 md = MarkdownIt("commonmark", {"html": True}).enable("table").use(anchors_plugin, max_level=3)
 out = pathlib.Path("public")
 shutil.copytree("static", out, dirs_exist_ok=True) if pathlib.Path("static").exists() else out.mkdir(exist_ok=True)
