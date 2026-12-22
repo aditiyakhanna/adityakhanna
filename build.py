@@ -2,7 +2,7 @@ import html, pathlib, shutil
 from markdown_it import MarkdownIt
 from mdit_py_plugins.anchors import anchors_plugin
 
-SITE = "https://YOUR-NAME.onrender.com"   # <- change to your Render address
+SITE = "https://adityakhanna.onrender.com/"   # <- change to your Render address
 NAME = "Exam Prep Hub"
 TAGLINE = "Free study guides for India's competitive exams"
 
